@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 |---|---|
 | **BS Activador** | Asigna acciones a los botones, a gestos en el inicio, a la barra de estado y a eventos. |
 | **AppData Panel** | Desliza hacia arriba sobre un ícono: cachés, datos, carpetas y ajustes de esa app. |
+| **Atajos en silencio** | Quita el aviso "Ejecutando…" de las automatizaciones de Atajos. |
 
 Después de instalar, cierra jinsb del todo, ábrelo y toca **Inject**.
 
@@ -17,6 +18,7 @@ Después de instalar, cierra jinsb del todo, ábrelo y toca **Inject**.
 
 - **BS Activador**: apaga Triggr Lite, porque usan los mismos botones.
 - **AppData Panel**: apaga AppData de Jond_ie, porque usan el mismo gesto. "Borrar datos" no se puede deshacer.
+- **Cyanide**: si también lo usas, aplica primero Cyanide y después jinsb. Para volver a usar Cyanide, cierra jinsb y haz respring.
 
 ## Créditos y licencia
 
@@ -24,4 +26,5 @@ GPL-3.0 (ver `LICENSE`). El código de cada tweak está completo dentro de `repo
 
 - BS Activador se basa en Triggr Lite y AppData Panel en AppData, ambos de [Jond_ie](https://github.com/Jond-ie/jinsb-repo).
 - El diseño del panel sigue el AppData de [mlgm66](https://github.com/mlgm66/jinsb), a partir del original de Fouad Raheb.
+- Atajos en silencio usa la misma vía que [StopShortcutsNotifications](https://github.com/itsjafer/StopShortcutsNotifications), de itsjafer.
 - La idea de BS Activador viene de Activator, de Ryan Petrich.
