@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 | **BS Activador** | Asigna acciones a los botones, a gestos en el inicio, a la barra de estado y a eventos. |
 | **AppData Panel** | Desliza hacia arriba sobre un ícono: cachés, datos, carpetas y ajustes de esa app. |
 | **Atajos en silencio** | Quita el aviso "Ejecutando…" de las automatizaciones de Atajos. |
-| **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola y se detenga al final. Experimental. |
+| **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola. Experimental. |
 | **Cerrar todo** | En la multitarea, arrastra una tarjeta hacia abajo y se cierran todas las apps. |
 
 Después de instalar **o actualizar**, cierra jinsb desde la multitarea (desliza su tarjeta hacia arriba), ábrelo y toca **Inject**. Hasta entonces sigue corriendo la versión anterior. "Cerrar todo" no cierra jinsb: hay que hacerlo a mano.
