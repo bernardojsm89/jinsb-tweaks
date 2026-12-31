@@ -11,13 +11,9 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 | **BS Activador** | Asigna acciones a los botones, a gestos en el inicio, a la barra de estado y a eventos. |
 | **AppData Panel** | Desliza hacia arriba sobre un ícono: cachés, datos, carpetas y ajustes de esa app. |
 | **Atajos en silencio** | Quita el aviso "Ejecutando…" de las automatizaciones de Atajos. |
-| **Scroll sin freno** | El impulso de tu dedo no se frena: sigue hasta que toques la pantalla. Uno por app. |
+| **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola. Experimental. |
 
 Después de instalar, cierra jinsb del todo, ábrelo y toca **Inject**.
-
-## Scroll sin freno
-
-Funciona dentro de cada app, así que se activa en la pestaña **Apps** de jinsb: elige la app y toca **Inject**. Dura hasta que cierres esa app. En LiveContainer, abre primero la app que quieras usar y después toca **Inject**. No funciona en Configuración ni en otras apps de iOS.
 
 ## Antes de usarlos
 
