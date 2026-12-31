@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 | **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola. Experimental. |
 | **Cerrar todo** | En la multitarea, arrastra una tarjeta hacia abajo y se cierran todas las apps. |
 
-Después de instalar **o actualizar**, cierra jinsb desde la multitarea (desliza su tarjeta hacia arriba), ábrelo y toca **Inject**. Hasta entonces sigue corriendo la versión anterior. "Cerrar todo" no cierra jinsb: hay que hacerlo a mano.
+Después de instalar **o actualizar**, toca **Respring** en jinsb, ábrelo otra vez y toca **Inject**, en ese orden. Sin eso sigue corriendo la versión anterior. Si solo cierras jinsb y vuelves a inyectar sin respring, varios tweaks que usan el mismo botón pueden dejar de responder.
 
 ## Antes de usarlos
 
