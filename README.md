@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 | **AppData Panel** | Desliza hacia arriba sobre un ícono: cachés, datos, carpetas y ajustes de esa app. |
 | **Atajos en silencio** | Quita el aviso "Ejecutando…" de las automatizaciones de Atajos. |
 | **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola. Experimental. |
+| **Cerrar todo** | En la multitarea, arrastra una tarjeta hacia abajo y se cierran todas las apps. |
 
 Después de instalar, cierra jinsb del todo, ábrelo y toca **Inject**.
 
@@ -28,4 +29,5 @@ GPL-3.0 (ver `LICENSE`). El código de cada tweak está completo dentro de `repo
 - BS Activador se basa en Triggr Lite y AppData Panel en AppData, ambos de [Jond_ie](https://github.com/Jond-ie/jinsb-repo).
 - El diseño del panel sigue el AppData de [mlgm66](https://github.com/mlgm66/jinsb), a partir del original de Fouad Raheb.
 - Atajos en silencio usa la misma vía que [StopShortcutsNotifications](https://github.com/itsjafer/StopShortcutsNotifications), de itsjafer.
+- La idea de Cerrar todo viene de KillControl, de Ginsu; el código es nuevo.
 - La idea de BS Activador viene de Activator, de Ryan Petrich.
