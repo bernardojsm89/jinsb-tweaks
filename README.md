@@ -17,7 +17,7 @@ Después de instalar, cierra jinsb del todo, ábrelo y toca **Inject**.
 
 ## Antes de usarlos
 
-- **BS Activador**: apaga Triggr Lite, porque usan los mismos botones.
+- **BS Activador**: apaga Triggr Lite y RealActionButton, porque usan los mismos botones.
 - **AppData Panel**: apaga AppData de Jond_ie, porque usan el mismo gesto. "Borrar datos" no se puede deshacer.
 - **Cyanide**: si también lo usas, aplica primero Cyanide y después jinsb. Para volver a usar Cyanide, cierra jinsb y haz respring.
 
