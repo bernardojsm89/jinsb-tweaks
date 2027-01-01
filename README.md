@@ -14,7 +14,8 @@ https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
 | **Scroll automático** | En todo el sistema, también Configuración: un botón sobre la app hace que baje sola y se detenga al final; en apps sin fin, como Facebook, sigue. Experimental. |
 | **Cerrar todo** | En la multitarea, arrastra una tarjeta hacia abajo y se cierran todas las apps. |
 | **Captura silenciosa** | Silencia el sonido de la captura de pantalla, incluso fuera del modo silencio. |
-| **CC Rápido** | Cierra el Centro de Control al elegir una red Wi-Fi o un Bluetooth, y con un toque largo. |
+| **BSQuickCC** | Cierra el Centro de Control al elegir una red Wi-Fi o un Bluetooth, y con un toque largo. |
+| **BS Sin Aviso de Pegar** | Quita el aviso "Permitir pegar" cuando la pantalla de inicio lee el portapapeles. |
 
 Después de instalar **o actualizar**, toca **Respring** en jinsb, ábrelo otra vez y toca **Inject**, en ese orden. Sin eso sigue corriendo la versión anterior. Si solo cierras jinsb y vuelves a inyectar sin respring, varios tweaks que usan el mismo botón pueden dejar de responder.
 
